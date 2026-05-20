@@ -54,6 +54,39 @@
       "moved_to_spam": "2026-05-20",
       "delete_on": "2026-06-19",
       "status": "pending_delete"
+    },
+    {
+      "id": "msg_20260520151719568517",
+      "sender": "scam@fake.com",
+      "subject": "",
+      "body_preview": "Congratulations, you won a prize",
+      "source": "email",
+      "received_at": "2026-05-20 15:17:19",
+      "moved_to_spam": "2026-05-20",
+      "delete_on": "2026-06-19",
+      "status": "pending_delete"
+    },
+    {
+      "id": "msg_20260520151720634771",
+      "sender": "scam@fake.com",
+      "subject": "",
+      "body_preview": "Claim your free gift card now",
+      "source": "email",
+      "received_at": "2026-05-20 15:17:20",
+      "moved_to_spam": "2026-05-20",
+      "delete_on": "2026-06-19",
+      "status": "pending_delete"
+    },
+    {
+      "id": "msg_20260520151721730515",
+      "sender": "scam@fake.com",
+      "subject": "",
+      "body_preview": "Your account has been suspended",
+      "source": "email",
+      "received_at": "2026-05-20 15:17:21",
+      "moved_to_spam": "2026-05-20",
+      "delete_on": "2026-06-19",
+      "status": "pending_delete"
     }
   ]
 }

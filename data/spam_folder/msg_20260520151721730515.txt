@@ -1,0 +1,7 @@
+ID      : msg_20260520151721730515
+From    : scam@fake.com
+Subject : 
+Source  : email
+Delete  : 2026-06-19
+
+Your account has been suspended
