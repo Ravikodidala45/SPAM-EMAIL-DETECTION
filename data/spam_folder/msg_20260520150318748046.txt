@@ -1,0 +1,7 @@
+ID      : msg_20260520150318748046
+From    : scam@fake.com
+Subject : 
+Source  : email
+Delete  : 2026-06-19
+
+Congratulations, you won a prize

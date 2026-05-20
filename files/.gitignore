@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.pkl
+*.egg-info/
+dist/
+build/
+.env
+data/spam_folder/
+data/spam_log.json
+data/blocked_senders.json
+data/delete_log.json
+data/alert_log.json
+models/
+.ipynb_checkpoints/
